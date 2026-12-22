@@ -82,7 +82,7 @@ This is a **heuristic first filter**, not a guarantee. Attackers paraphrase, tra
 
 ## Tests
 
-Standard-library `unittest`, no dependencies. CI runs them on Python 3.10 to 3.13 (Linux) plus Windows and macOS.
+Standard-library `unittest`, no dependencies. CI runs them on Python 3.10 to 3.13 (Linux) plus Windows.
 
 ```bash
 python -m unittest discover -s tests -v
